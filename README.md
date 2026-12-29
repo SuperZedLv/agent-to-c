@@ -1,28 +1,35 @@
-# Agent-to-C
+# Agent-to-C：个人用户 AI Agent SaaS 产品矩阵
 
-个人用户 AI Agent SaaS 产品矩阵规划仓库。
+面向全球个人用户的10款垂直Agent SaaS产品规划与研发总仓库。
 
-## 规划文档
+## 产品矩阵
+| # | 产品 | 核心价值 |
+|---|---|---|
+| 01 | AI Life | 个人日程、待办、提醒和计划 |
+| 02 | AI Video | 从创意到脚本、素材和视频成片 |
+| 03 | AI Tutor | 个性化学习、训练和反馈 |
+| 04 | AI Career | 简历、岗位匹配和面试训练 |
+| 05 | AI Shopping | 商品发现、比较和购买决策 |
+| 06 | AI Travel | 预算、行程、路线和旅途调整 |
+| 07 | AI Finance | 账单、预算、现金流和消费分析 |
+| 08 | AI Image | 图片生成、修复、编辑和导出 |
+| 09 | AI Speaking | 语音对话、纠错和学习报告 |
+| 10 | AI Creator | 账号定位、选题、内容和复盘 |
 
-- [总体产品规划](PRODUCT-STRATEGY.md)
-- [统一技术架构](TECHNICAL-ARCHITECTURE.md)
-- [商业化与 BT 积分计费](COMMERCIALIZATION-BILLING.md)
-- [F0–F3 研发路线与验收](ROADMAP-ACCEPTANCE.md)
-- [Claude Code 总控研发任务书](CLAUDE-CODE-MASTER-TASK.md)
+## 文档导航
+- [总体产品规划](docs/00-总体产品规划.md)
+- [统一技术架构](docs/01-统一技术架构.md)
+- [商业化与计费](docs/02-商业化与计费.md)
+- [研发路线与 Claude Code 执行规范](docs/03-研发路线与Claude执行规范.md)
+- [安全、隐私与合规](docs/04-安全隐私合规.md)
+- [统一验收标准](docs/05-统一验收标准.md)
+- [10款产品独立PRD](products/)
 
-## 10 款产品 PRD
+## 核心原则
+- 10款产品共享身份、Agent任务、模型路由、文件、订阅、BT积分、审计和运营基础设施。
+- 每款产品独立工作台、垂直工作流和业务数据，可独立部署和商业运营。
+- 模型统一通过 BEST TOKEN API 调用；密钥只在服务端管理。
+- Docker Compose部署；GitHub Actions构建；Harbor镜像；健康检查、备份和回滚。
+- 真实任务、真实数据源和真实测试；禁止演示数据冒充已交付能力。
 
-1. [AI Life｜个人生活管家](products/01-ai-life/PRD.md)
-2. [AI Video｜短视频创作](products/02-ai-video/PRD.md)
-3. [AI Tutor｜私人学习导师](products/03-ai-tutor/PRD.md)
-4. [AI Career｜求职就业](products/04-ai-career/PRD.md)
-5. [AI Shopping｜智能购物](products/05-ai-shopping/PRD.md)
-6. [AI Travel｜旅行规划](products/06-ai-travel/PRD.md)
-7. [AI Finance｜个人财务](products/07-ai-finance/PRD.md)
-8. [AI Image｜图片处理](products/08-ai-image/PRD.md)
-9. [AI Speaking｜口语陪练](products/09-ai-speaking/PRD.md)
-10. [AI Creator｜自媒体运营](products/10-ai-creator/PRD.md)
-
-## 项目原则
-
-10 款产品共享身份、任务、模型接入、会员/积分、文件、审计和运营基础设施；每款产品保持独立体验、独立 PRD、独立验收和可独立部署。当前提交的是规划文档，不代表产品已开发或通过测试。
+本仓库用于产品规划、技术契约和执行规范。文档中的计划不代表代码已经开发、测试或上线。
